@@ -1,0 +1,767 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>1,5°C Telah Terlampaui: Oxford Memetakan Krisis yang Dunia Belum Siap Hadapi | SDGInsight</title>
+<meta name="description" content="Oxford Open Climate Change: suhu bumi 1,52°C, peringatan ilmuwan soal fosil, implikasi hukum overshoot, & kerugian GDP hingga -55%. Laporan mendalam SDGInsight.">
+<meta name="keywords" content="temperature overshoot, 1.5 derajat, Paris Agreement, fossil fuel, climate law, GDP climate damage, SDG 13, Oxford climate">
+<meta property="og:title" content="1,5°C Telah Terlampaui: Oxford Memetakan Krisis yang Dunia Belum Siap Hadapi">
+<meta property="og:description" content="Tiga studi dari Oxford Open Climate Change mengonfirmasi: bumi sudah melewati ambang batas Paris. Konsekuensinya mencakup hukum, ekonomi, dan kesehatan planet.">
+<meta property="og:type" content="article">
+<link rel="canonical" href="https://www.sdginsight.com/iklim/overshoot-15c-oxford-implikasi-hukum-ekonomi-kesehatan">
+
+<style>
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+html { scroll-behavior: smooth; }
+body {
+  font-family: 'Georgia', 'Times New Roman', serif;
+  background: #f7f7f5;
+  color: #1c1c1c;
+  line-height: 1.9;
+  font-size: 17px;
+}
+img { max-width: 100%; height: auto; display: block; }
+a { color: #1a3a7a; text-decoration: none; }
+a:hover { text-decoration: underline; }
+
+/* ── TOP NAV ── */
+.topbar {
+  background: #0c1f4a;
+  padding: 0 36px;
+  height: 56px;
+  display: flex; align-items: center; justify-content: space-between;
+  position: sticky; top: 0; z-index: 100;
+  box-shadow: 0 2px 14px rgba(0,0,0,0.3);
+}
+.topbar-logo {
+  font-family: 'Arial', sans-serif;
+  font-size: 1.1rem; font-weight: 800;
+  letter-spacing: 3px; text-transform: uppercase;
+  color: #7eb8f7;
+}
+.topbar-logo span { color: #fff; }
+.topbar-nav { display: flex; gap: 28px; }
+.topbar-nav a {
+  font-family: 'Arial', sans-serif;
+  font-size: 0.78rem; font-weight: 600;
+  letter-spacing: 1.2px; text-transform: uppercase;
+  color: rgba(255,255,255,0.65);
+  transition: color 0.2s;
+}
+.topbar-nav a:hover { color: #7eb8f7; text-decoration: none; }
+
+/* ── HERO ── */
+.hero {
+  background: linear-gradient(160deg, #060f2a 0%, #0c2050 40%, #1a3a7a 80%, #c0392b 100%);
+  color: #fff;
+  padding: 80px 40px 68px;
+  text-align: center;
+  position: relative; overflow: hidden;
+}
+.hero::after {
+  content: '';
+  position: absolute; inset: 0;
+  background-image: radial-gradient(circle at 15% 60%, rgba(192,57,43,0.12) 0%, transparent 45%),
+                    radial-gradient(circle at 85% 20%, rgba(126,184,247,0.08) 0%, transparent 40%);
+  pointer-events: none;
+}
+.hero-eyebrow {
+  display: inline-flex; align-items: center; gap: 8px;
+  background: rgba(192,57,43,0.2);
+  border: 1px solid rgba(192,57,43,0.5);
+  border-radius: 24px;
+  padding: 6px 18px;
+  font-family: 'Arial', sans-serif;
+  font-size: 0.72rem; font-weight: 700;
+  letter-spacing: 2.5px; text-transform: uppercase;
+  color: #ff9e94;
+  margin-bottom: 28px;
+}
+.hero-eyebrow::before { content: '🔴'; font-size: 0.65rem; }
+.hero h1 {
+  font-size: clamp(1.85rem, 4vw, 2.9rem);
+  font-weight: 700; line-height: 1.22;
+  max-width: 880px; margin: 0 auto 22px;
+  position: relative; z-index: 1;
+}
+.hero h1 em { color: #ff9e94; font-style: normal; }
+.hero-deck {
+  font-size: 1.12rem;
+  color: rgba(255,255,255,0.78);
+  max-width: 680px; margin: 0 auto 36px;
+  line-height: 1.7; font-style: italic;
+  position: relative; z-index: 1;
+}
+.hero-meta {
+  font-family: 'Arial', sans-serif; font-size: 0.77rem;
+  color: rgba(255,255,255,0.42); letter-spacing: 0.8px;
+  position: relative; z-index: 1;
+}
+.hero-meta strong { color: rgba(255,255,255,0.65); }
+
+/* ── ARTICLE WRAP ── */
+.article-wrap { max-width: 840px; margin: 0 auto; padding: 52px 24px 90px; }
+
+/* ── SOURCE BADGE ── */
+.source-badge {
+  background: #edf2fc;
+  border-left: 5px solid #1a3a7a;
+  padding: 16px 22px; margin-bottom: 40px;
+  border-radius: 0 8px 8px 0;
+  font-family: 'Arial', sans-serif; font-size: 0.84rem;
+  color: #1a2a5a; line-height: 1.6;
+}
+.source-badge strong { color: #0c1f4a; }
+
+/* ── TAGS ── */
+.tag-row { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 36px; }
+.tag {
+  background: #edf2fc; border: 1px solid #b0c4e8;
+  color: #1a3a7a; font-family: 'Arial', sans-serif;
+  font-size: 0.73rem; font-weight: 700;
+  letter-spacing: 0.8px; padding: 4px 13px;
+  border-radius: 20px; text-transform: uppercase;
+}
+.tag.red { background: #fdecea; border-color: #f5a9a3; color: #a93226; }
+.tag.orange { background: #fef5e7; border-color: #f5cba7; color: #a04000; }
+
+/* ── BODY ── */
+p { margin-bottom: 24px; }
+
+/* ── HEADINGS ── */
+h2 {
+  font-size: 1.52rem; color: #0c1f4a;
+  margin: 52px 0 16px;
+  padding-bottom: 10px;
+  border-bottom: 2.5px solid #b0c4e8;
+  line-height: 1.3;
+}
+h3 {
+  font-size: 1.17rem; color: #1a3a7a;
+  margin: 34px 0 12px;
+  font-style: italic; font-weight: 700;
+}
+
+/* ── PULL QUOTE ── */
+.pullquote {
+  border-left: 5px solid #c0392b;
+  background: #fdecea;
+  border-radius: 0 10px 10px 0;
+  padding: 24px 32px; margin: 40px 0;
+}
+.pullquote blockquote {
+  font-size: 1.2rem; font-style: italic;
+  color: #4a0a0a; line-height: 1.65; margin-bottom: 10px;
+}
+.pullquote cite {
+  font-family: 'Arial', sans-serif;
+  font-size: 0.8rem; color: #666; font-style: normal;
+}
+
+/* ── STATS GRID ── */
+.stats-grid {
+  display: grid; grid-template-columns: repeat(3, 1fr);
+  gap: 16px; margin: 36px 0;
+}
+.stat-card {
+  background: #fff; border: 1px solid #d0dff5;
+  border-radius: 10px; padding: 20px 16px; text-align: center;
+  box-shadow: 0 2px 10px rgba(26,58,122,0.06);
+}
+.stat-card .number {
+  display: block; font-size: 2rem; font-weight: 700;
+  color: #c0392b; line-height: 1.1; margin-bottom: 6px;
+}
+.stat-card .number.blue { color: #1a3a7a; }
+.stat-card .label {
+  font-family: 'Arial', sans-serif; font-size: 0.8rem;
+  color: #555; line-height: 1.4;
+}
+
+/* ── TABLE ── */
+.data-table-wrap { overflow-x: auto; margin: 28px 0 36px; }
+table { width: 100%; border-collapse: collapse; font-family: 'Arial', sans-serif; font-size: 0.88rem; }
+thead tr { background: #0c1f4a; }
+thead th { color: #7eb8f7; padding: 13px 16px; text-align: left; font-weight: 600; white-space: nowrap; }
+tbody td { padding: 11px 16px; border-bottom: 1px solid #dde8f8; color: #2c2c2c; vertical-align: top; }
+tbody tr:nth-child(even) td { background: #f3f7fd; }
+tbody tr:hover td { background: #e8f0fb; }
+
+/* ── CHART FIGURE ── */
+.chart-fig {
+  margin: 40px 0;
+  background: #fff; border: 1px solid #d0dff5;
+  border-radius: 12px; overflow: hidden;
+  box-shadow: 0 3px 18px rgba(0,0,0,0.07);
+}
+.chart-fig img { width: 100%; }
+.chart-fig figcaption {
+  padding: 12px 20px 14px;
+  font-family: 'Arial', sans-serif; font-size: 0.81rem;
+  color: #666; background: #f5f8fd;
+  border-top: 1px solid #dde8f8; font-style: italic;
+}
+
+/* ── CALLOUT BOXES ── */
+.callout {
+  border-radius: 12px; padding: 30px 36px; margin: 44px 0;
+}
+.callout.blue-dark {
+  background: linear-gradient(135deg, #0c1f4a, #1a3a7a);
+  color: #fff;
+}
+.callout.red {
+  background: linear-gradient(135deg, #5a0a0a, #a93226);
+  color: #fff;
+}
+.callout.amber {
+  background: #fff8e6; border: 1px solid #f0d080;
+  border-left: 5px solid #e6a817;
+  color: #3a2a00;
+}
+.callout-label {
+  font-family: 'Arial', sans-serif;
+  font-size: 0.68rem; letter-spacing: 3px;
+  text-transform: uppercase; margin-bottom: 12px;
+  display: flex; align-items: center; gap: 8px;
+}
+.callout.blue-dark .callout-label { color: #7eb8f7; }
+.callout.red .callout-label { color: #ff9e94; }
+.callout.amber .callout-label { color: #a07000; font-weight: 700; }
+.callout p { font-size: 1.04rem; line-height: 1.72; margin: 0; }
+.callout.blue-dark p, .callout.red p { color: #fff; }
+.callout strong { }
+.callout.blue-dark strong, .callout.red strong { color: #a8cbf0; }
+
+/* ── INFOGRAPHIC ── */
+.infographic {
+  background: #fff; border: 1.5px solid #d0dff5;
+  border-radius: 12px; padding: 26px 30px; margin: 36px 0;
+  box-shadow: 0 2px 14px rgba(26,58,122,0.07);
+}
+.infographic-title {
+  font-family: 'Arial', sans-serif; font-size: 0.72rem;
+  font-weight: 700; letter-spacing: 2.5px; text-transform: uppercase;
+  color: #1a3a7a; margin-bottom: 20px;
+  border-bottom: 1px solid #d0dff5; padding-bottom: 10px;
+}
+.pathway-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 12px; }
+.pathway-item {
+  border-radius: 8px; padding: 16px 12px; text-align: center;
+  font-size: 0.86rem; line-height: 1.5;
+}
+.pathway-item.blue { background: #edf2fc; border: 1px solid #b0c4e8; color: #0c1f4a; }
+.pathway-item.red  { background: #fdecea; border: 1px solid #f5a9a3; color: #6b0a0a; }
+.pathway-item.amber{ background: #fef5e7; border: 1px solid #f5cba7; color: #5a2d00; }
+.pathway-item.green{ background: #e8f8ee; border: 1px solid #a8deb8; color: #0d4020; }
+.pathway-item strong { display: block; font-size: 1.5rem; margin-bottom: 4px; }
+
+/* ── MASTER PHOTO ── */
+.master-photo {
+  background: linear-gradient(150deg, #060f2a 0%, #0c2050 40%, #1a3a7a 70%, #c0392b 100%);
+  border-radius: 12px; overflow: hidden;
+  height: 300px; display: flex; align-items: center; justify-content: center;
+  text-align: center; position: relative; margin-bottom: 44px;
+}
+.master-photo::before {
+  content: ''; position: absolute; inset: 0;
+  background: url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='%23ffffff' fill-opacity='0.04'%3E%3Ccircle cx='30' cy='30' r='2'/%3E%3C/g%3E%3C/svg%3E");
+}
+.master-photo-inner { z-index: 2; padding: 32px; }
+.master-photo-inner .icon { font-size: 4rem; margin-bottom: 16px; }
+.master-photo-inner p {
+  color: rgba(255,255,255,0.88); font-size: 1.05rem;
+  font-style: italic; max-width: 560px; margin: 0 auto; line-height: 1.6;
+}
+.master-photo-inner .credit {
+  font-family: 'Arial', sans-serif; font-size: 0.72rem;
+  color: rgba(255,255,255,0.4); margin-top: 14px; letter-spacing: 1px;
+}
+
+/* ── AI SUMMARY ── */
+.ai-summary {
+  background: linear-gradient(135deg, #0c1f4a 0%, #1a3a7a 100%);
+  border-radius: 12px; padding: 30px 36px; margin: 52px 0 0;
+  border: 1px solid rgba(126,184,247,0.2);
+}
+.ai-summary-label {
+  font-family: 'Arial', sans-serif; font-size: 0.68rem;
+  letter-spacing: 3px; text-transform: uppercase;
+  color: #7eb8f7; margin-bottom: 12px;
+}
+.ai-summary p { color: #e8f0fb; font-size: 1rem; line-height: 1.75; margin: 0; font-style: italic; }
+
+/* ── META BOX ── */
+.meta-box {
+  background: #fff; border: 1px solid #d0dff5; border-radius: 10px;
+  padding: 24px 28px; margin-top: 48px;
+  font-family: 'Arial', sans-serif; font-size: 0.84rem; color: #444; line-height: 1.7;
+}
+.meta-box strong { color: #0c1f4a; }
+.meta-box code { background: #edf2fc; padding: 2px 8px; border-radius: 4px; color: #1a3a7a; }
+
+/* ── FOOTER ── */
+footer {
+  background: #0c1f4a; color: rgba(255,255,255,0.5);
+  text-align: center; padding: 30px 24px;
+  font-family: 'Arial', sans-serif; font-size: 0.79rem; line-height: 1.8;
+}
+footer a { color: #7eb8f7; }
+
+@media (max-width: 680px) {
+  .hero { padding: 50px 20px 44px; }
+  .hero h1 { font-size: 1.6rem; }
+  .stats-grid { grid-template-columns: 1fr 1fr; }
+  .pathway-grid { grid-template-columns: 1fr 1fr; }
+  .topbar-nav { display: none; }
+  .article-wrap { padding: 32px 18px 64px; }
+}
+</style>
+</head>
+<body>
+
+<!-- NAVIGATION -->
+<nav class="topbar">
+  <div class="topbar-logo">SDG<span>Insight</span></div>
+  <div class="topbar-nav">
+    <a href="#">Iklim</a><a href="#">ESG</a><a href="#">Hukum</a>
+    <a href="#">Ekonomi</a><a href="#">Riset</a><a href="#">Tentang</a>
+  </div>
+</nav>
+
+<!-- HERO -->
+<header class="hero">
+  <div class="hero-eyebrow">Peringatan Darurat · Oxford Open Climate Change</div>
+  <h1>
+    <em>1,5°C Telah Terlampaui.</em><br>
+    Oxford Memetakan Krisis yang Dunia Belum Siap Hadapi
+  </h1>
+  <p class="hero-deck">
+    Tiga studi dari jurnal Oxford Open Climate Change mengonfirmasi apa yang selama ini ditakuti:
+    ambang batas Paris sudah dilanggar — dan konsekuensinya menyentuh hukum internasional,
+    keruntuhan ekonomi, hingga polusi suara yang tak terlihat.
+  </p>
+  <div class="hero-meta">
+    <strong>SDGInsight.com</strong> &nbsp;·&nbsp; Maret 2026 &nbsp;·&nbsp;
+    Basis riset: <em>Oxford Open Climate Change</em>, Oxford University Press &nbsp;·&nbsp;
+    Open Access — academic.oup.com/oocc
+  </div>
+</header>
+
+<!-- ARTICLE BODY -->
+<main class="article-wrap">
+
+  <!-- SOURCE BADGE -->
+  <div class="source-badge">
+    <strong>Sumber Riset Primer:</strong>
+    (1) Wolf et al. — <em>"Scientists' Warning on Fossil Fuels"</em>, Oxford Open Climate Change, Vol. 5, 2025. DOI: 10.1093/oxfclm/kgaf011 &nbsp;|&nbsp;
+    (2) Dodds et al. — <em>"Overshooting 1.5°C: Economic and Legal Consequences"</em>, Oxford Open Climate Change, 2025 &nbsp;|&nbsp;
+    (3) Cai et al. — <em>"Tackling Noise Pollution in Climate Adaptation"</em>, Oxford Open Climate Change, Vol. 5, 2025. DOI: 10.1093/oxfclm/kgaf021 &nbsp;|&nbsp;
+    Semua artikel berstatus <strong>Open Access</strong> penuh.
+  </div>
+
+  <!-- TAGS -->
+  <div class="tag-row">
+    <span class="tag red">SDG 13 · Aksi Iklim</span>
+    <span class="tag red">Temperature Overshoot</span>
+    <span class="tag orange">Paris Agreement</span>
+    <span class="tag orange">Fossil Fuel Warning</span>
+    <span class="tag">Hukum Iklim</span>
+    <span class="tag">Risiko GDP</span>
+    <span class="tag">Net-Negative Emissions</span>
+    <span class="tag">Planetary Health</span>
+  </div>
+
+  <!-- MASTER PHOTO ILLUSTRATION -->
+  <figure class="master-photo" role="img" aria-label="Ilustrasi konseptual: planet yang mendekati ambang batas 1,5 derajat celsius overshoot">
+    <div class="master-photo-inner">
+      <div class="icon">🌡️⚖️🌏</div>
+      <p>
+        "Kita tidak sedang berdebat soal apakah 1,5°C akan terlampaui. Kita sudah membahasnya dalam past tense."
+        <br><br>— Prof. Joeri Rogelj, Imperial College London, Oxford Overshoot Conference 2025
+      </p>
+      <div class="credit">ILUSTRASI KONSEPTUAL · SDGINSIGHT.COM · MARET 2026</div>
+    </div>
+  </figure>
+
+  <!-- ── LEAD ── -->
+  <p>
+    Selama 21 dari 22 bulan terakhir, suhu permukaan bumi tercatat di atas 1,5°C dibanding
+    era pra-industri. Bukan tren gradual. Bukan proyeksi model. Ini data aktual yang dikonfirmasi
+    oleh laporan <em>Indicators of Global Climate Change 2024</em> yang diterbitkan oleh jaringan
+    ilmuwan Oxford pada pertengahan 2025: suhu permukaan global mencapai <strong>1,52°C</strong>,
+    sementara pemanasan yang secara langsung disebabkan aktivitas manusia sudah menyentuh 1,36°C
+    dengan laju 0,27°C per dekade — tercepat dalam catatan instrumental modern.
+  </p>
+  <p>
+    Di tengah angka-angka yang semakin suram itu, jurnal <em>Oxford Open Climate Change</em>
+    — platform interdisipliner Oxford University Press yang menjembatani sains iklim dengan
+    hukum, ekonomi, dan kesehatan publik — menerbitkan serangkaian studi yang tidak sekadar
+    melaporkan krisis, melainkan membedah lapisan-lapisannya. Dari peringatan keras para ilmuwan
+    soal bahan bakar fosil, hingga konsekuensi hukum dari <em>overshoot</em>, hingga dampak
+    polusi suara yang selama ini absen dari agenda iklim global.
+  </p>
+
+  <!-- STATS GRID -->
+  <div class="stats-grid">
+    <div class="stat-card">
+      <span class="number">1,52°C</span>
+      <span class="label">Suhu permukaan global 2024 di atas pra-industri</span>
+    </div>
+    <div class="stat-card">
+      <span class="number">40,8 Gt</span>
+      <span class="label">Emisi CO₂ dari bahan bakar fosil — rekor tertinggi 2024</span>
+    </div>
+    <div class="stat-card">
+      <span class="number red">−55%</span>
+      <span class="label">Estimasi dampak GDP tahunan pada skenario 3°C (observasi)</span>
+    </div>
+  </div>
+
+  <!-- ═══════════════════ SECTION 1 ═══════════════════ -->
+  <h2>Peringatan Para Ilmuwan: Bahan Bakar Fosil Adalah Akar Krisis, Bukan Sekadar Kontributornya</h2>
+
+  <p>
+    Para ilmuwan sudah mengeluarkan peringatan iklim selama beberapa dekade. Yang membuat studi
+    Oxford 2025 ini berbeda adalah nadanya — tidak ada nuansa, tidak ada "di satu sisi, di sisi lain".
+    Publikasi berjudul <em>"Scientists' Warning on Fossil Fuels"</em> yang terbit di
+    <em>Oxford Open Climate Change</em> menyatakan secara eksplisit: bahan bakar fosil dan industri
+    yang menopangnya adalah <strong>akar tunggal dari krisis yang saling berkaitan</strong> — iklim,
+    kesehatan, keanekaragaman hayati, keadilan sosial.
+  </p>
+  <p>
+    Angka-angkanya tidak bisa dibantah. Bahan bakar fosil menyumbang <strong>sekitar 90%</strong>
+    dari seluruh emisi CO₂ yang disebabkan manusia. Pada 2024, konsumsi batu bara, minyak bumi,
+    dan gas alam semuanya mencapai rekor tertinggi secara bersamaan — total emisi terkait energi
+    menyentuh 40,8 gigaton CO₂. Sementara itu, gabungan konsumsi solar dan angin masih 31 kali
+    lebih kecil dari konsumsi bahan bakar fosil.
+  </p>
+
+  <!-- CHART 3: Fossil vs renewables -->
+  <figure class="chart-fig">
+    <img src="ox_chart3_fossil.png" alt="Bar chart perbandingan emisi CO₂ dari sumber energi global 2024: batubara, minyak bumi, gas alam vs solar angin">
+    <figcaption>
+      <strong>Gambar 1:</strong> Komparasi kontribusi emisi CO₂ dari sumber energi global pada 2024.
+      Kombinasi solar dan angin masih kalah jauh dari masing-masing bahan bakar fosil secara individual.
+      Sumber: State of Climate Report 2025; adaptasi visualisasi SDGInsight.
+    </figcaption>
+  </figure>
+
+  <p>
+    Para penulis studi ini — yang mencakup lebih dari 30 ilmuwan dari Boston University School of
+    Public Health, UC Berkeley, dan berbagai institusi internasional — tidak hanya menyoroti
+    dampak iklim. Mereka mendokumentasikan bagaimana polusi bahan bakar fosil memengaruhi
+    kesehatan di <em>setiap tahap kehidupan</em>: dari risiko kelahiran prematur, leukemia pada
+    anak-anak, hingga depresi berat pada orang dewasa yang tinggal dekat infrastruktur fosil.
+    Seruan mereka spesifik dan tanpa kompromi: hentikan ekspansi bahan bakar fosil segera.
+    Bukan bertahap. Segera.
+  </p>
+
+  <div class="pullquote">
+    <blockquote>
+      "Fossil fuel pollution impacts health at every stage of life, with elevated risks for conditions
+      ranging from premature births to childhood leukemia and severe depression. We've got to work
+      fast to end fossil fuel operations near our homes, schools and hospitals."
+    </blockquote>
+    <cite>— David J.X. González, UC Berkeley School of Public Health, dalam <em>Oxford Open Climate Change</em>, 2025</cite>
+  </div>
+
+  <!-- ═══════════════════ SECTION 2 ═══════════════════ -->
+  <h2>Melampau 1,5°C: Ketika Angka di Termometer Menjadi Kasus Hukum Internasional</h2>
+
+  <h3>Overshoot bukan "skenario alternatif" — ia sudah terjadi</h3>
+  <p>
+    Melampaui target 1,5°C secara sementara kemudian kembali ke bawahnya melalui pengurangan emisi
+    agresif — itulah yang dimaksud dengan <em>temperature overshoot</em>. Selama bertahun-tahun,
+    overshoot dibahas sebagai skenario hipotetis. Tidak lagi. Dengan suhu permukaan yang sudah
+    melewati 1,5°C selama hampir dua tahun berturut-turut, pertanyaannya kini bukan
+    <em>apakah</em> overshoot akan terjadi, melainkan <em>seberapa dalam dan seberapa lama</em>
+    ia akan berlangsung.
+  </p>
+
+  <!-- CHART 1: Temperature trend -->
+  <figure class="chart-fig">
+    <img src="ox_chart1_temp.png" alt="Line chart suhu permukaan global vs target Paris 1,5°C 2015-2024">
+    <figcaption>
+      <strong>Gambar 2:</strong> Suhu permukaan global (merah) sudah melampaui garis target Paris 1,5°C (hijau)
+      pada 2024, mencapai 1,52°C. Pemanasan yang secara langsung disebabkan manusia (oranye putus-putus)
+      berada di 1,36°C dengan laju 0,27°C per dekade.
+      Sumber: Indicators of Global Climate Change 2024, Oxford Climate.
+    </figcaption>
+  </figure>
+
+  <h3>Implikasi hukum yang terus menguat — bukan sekadar retorika</h3>
+  <p>
+    Studi-studi Oxford menemukan bahwa konsekuensi hukum dari overshoot tidak muncul tiba-tiba
+    saat termometer menembus angka tertentu. Mereka menguat secara bertahap — sebelum, selama,
+    dan setelah ambang batas dilampaui. Prof. Lavanya Rajamani dari University of Oxford,
+    seorang pakar hukum lingkungan internasional, menegaskan bahwa
+    <em>"1,5°C tetap hidup dan relevan di dunia hukum"</em> — tetapi mekanisme UNFCCC memiliki
+    batas-batas yang sangat nyata dalam mengeksekusi kewajiban overshoot.
+  </p>
+  <p>
+    Yang lebih fundamental: para peneliti membuktikan bahwa <strong>net-zero tidak cukup</strong>.
+    Stabilisasi emisi pada net-zero di pertengahan abad akan menghasilkan pemanasan di atas 1,5°C.
+    Jalur yang benar-benar mengembalikan suhu ke bawah 1,5°C mensyaratkan <strong>emisi negatif
+    bersih</strong> (<em>net-negative emissions</em>) — artinya, menyerap lebih banyak CO₂ dari
+    atmosfer daripada yang dilepaskan. Target yang belum diadopsi oleh hampir semua Nationally
+    Determined Contributions (NDC) yang ada.
+  </p>
+
+  <!-- Pathway infographic -->
+  <div class="infographic">
+    <div class="infographic-title">🔬 Infografis: Empat Variabel Kritis Skenario Overshoot</div>
+    <div class="pathway-grid">
+      <div class="pathway-item blue">
+        <strong>+0,1–0,3°C</strong>
+        Rentang overshoot yang saat ini diproyeksikan di atas 1,5°C sebelum kembali
+      </div>
+      <div class="pathway-item red">
+        <strong>+15%</strong>
+        Lebih banyak kematian akibat panas di abad ke-21 dibanding jalur <0,1°C overshoot
+      </div>
+      <div class="pathway-item amber">
+        <strong>340 th.</strong>
+        Durasi overshoot pada skenario SSP2-4.5 tanpa intervensi SRM (solar radiation modification)
+      </div>
+      <div class="pathway-item green">
+        <strong>−18%</strong>
+        Pengurangan durasi overshoot jika peak shaving SRM diimplementasikan (Oxford, 2025)
+      </div>
+    </div>
+    <p style="font-family:Arial,sans-serif;font-size:0.8rem;color:#666;margin-top:16px;margin-bottom:0;">
+      Sumber: Oxford Open Climate Change, Vol. 5, 2025; Carbon Brief Overshoot Conference Report, 2025.
+    </p>
+  </div>
+
+  <!-- ═══════════════════ SECTION 3 ═══════════════════ -->
+  <h2>Biaya Tersembunyi Overshoot: Ekonomi yang Dihantam Sebelum Kita Siap</h2>
+
+  <p>
+    Berapa harga dari melampaui 1,5°C — bahkan secara sementara? Studi ekonomi dari Oxford dan
+    UCL menawarkan jawaban yang menggelisahkan: dampaknya bergantung pada metode kalkulasi, dan
+    perbedaan antarmetode bisa mencapai satu orde magnitude. Ini bukan soal ketidakpastian yang
+    biasa — ini adalah sinyal bahwa kita belum memiliki alat yang memadai untuk mengukur kerusakan
+    yang sedang kita ciptakan.
+  </p>
+  <p>
+    Menggunakan model ekonomi CGE (<em>Computable General Equilibrium</em>), proyeksi dampak GDP
+    tahunan pada skenario 3°C berkisar dari <strong>−5% hingga +3%</strong> — angka yang sudah
+    mengkhawatirkan. Namun ketika para peneliti beralih ke pendekatan berbasis observasi kerugian
+    nyata yang sudah terjadi, proyeksi itu melompat ke <strong>−55% per tahun</strong> pada
+    skenario 3°C. Perbedaan ini mencerminkan satu hal: model konvensional secara sistematis
+    <em>meremehkan</em> dampak cuaca ekstrem, yang justru sulit diprediksi namun semakin intensif.
+  </p>
+
+  <!-- CHART 2: GDP impact -->
+  <figure class="chart-fig">
+    <img src="ox_chart2_gdp.png" alt="Bar chart estimasi dampak skenario pemanasan global terhadap GDP tahunan">
+    <figcaption>
+      <strong>Gambar 3:</strong> Estimasi dampak tahunan terhadap GDP global berdasarkan berbagai skenario
+      pemanasan. Pada skenario 3°C menggunakan metode observasi kerugian nyata, estimasi mencapai −55%/tahun.
+      Sumber: Oxford Open Climate Change 2025; UCL Economic Analysis; adaptasi SDGInsight.
+    </figcaption>
+  </figure>
+
+  <div class="callout amber">
+    <div class="callout-label">⚠️ Hidden Cost Analysis</div>
+    <p>
+      Model ekonomi standar secara sistematis <strong>meremehkan biaya iklim</strong> karena tidak
+      mengintegrasikan nilai non-linear dari cuaca ekstrem, kerusakan ekosistem kaskade, dan
+      kehilangan modal manusia. Studi Oxford menemukan bahwa <strong>bahkan pada estimasi
+      "optimis"</strong>, overshoot sementara di atas 1,5°C tetap menghasilkan penurunan GDP
+      global dibanding skenario tanpa overshoot. Tidak ada skenario overshoot yang "gratis".
+    </p>
+  </div>
+
+  <!-- ═══════════════════ SECTION 4 ═══════════════════ -->
+  <h2>Polusi Suara dan Iklim: Variabel yang Luput dari Semua Agenda Kebijakan</h2>
+
+  <p>
+    Di antara seluruh studi yang diterbitkan Oxford Open Climate Change pada 2025, salah satu
+    yang paling mengejutkan secara konseptual bukan tentang emisi, bukan tentang hukum —
+    melainkan tentang suara. Penelitian oleh Cai, Huang, Havyarimana, dan Hansell dari
+    University of Warwick dan University of Leicester mengungkap apa yang mereka sebut sebagai
+    "titik buta" dalam strategi iklim global: <strong>polusi suara dari transportasi</strong>.
+  </p>
+  <p>
+    Transisi menuju net-zero akan mentransformasi lanskap suara secara fundamental. Kendaraan
+    listrik lebih senyap. Angkutan publik berbasis kereta lebih sedikit bergetar. Angin dan
+    matahari tidak menghasilkan suara seperti turbin berbahan bakar. Namun tanpa perencanaan
+    yang eksplisit, transisi ini juga bisa menciptakan jenis polusi suara baru — dari
+    infrastruktur energi terbarukan berskala besar, misalnya turbin angin di dekat pemukiman.
+    Studi Oxford menyimpulkan bahwa dampak kesehatan dari polusi suara saat ini
+    <em>"kemungkinan underestimated"</em> karena bukti-bukti terbaru belum terintegrasi ke
+    dalam perhitungan beban kesehatan global.
+  </p>
+  <p>
+    Yang lebih penting dari fakta ilmiahnya adalah implikasi kebijakannya. Hampir tidak ada
+    NDC, strategi net-zero, atau rencana adaptasi iklim yang memuat komponen noise policy
+    secara eksplisit. House of Lords Inggris sudah memperingatkan hal ini sejak 2023, mendesak
+    pemerintah untuk merencanakan implikasi polusi suara dalam implementasi strategi net-zero
+    hingga 2050. Di Asia Tenggara — dengan kota-kota berpenduduk padat yang sedang merencanakan
+    ekspansi infrastruktur transportasi massal berbasis listrik — celah kebijakan ini bisa
+    berubah menjadi krisis kesehatan publik yang bisa dicegah.
+  </p>
+
+  <div class="callout blue-dark">
+    <div class="callout-label">🌐 Perspektif Asia: Celah Kebijakan yang Mendesak</div>
+    <p>
+      Jakarta, Manila, Hanoi, dan Dhaka sedang memperluas jaringan MRT dan BRT sebagai bagian
+      dari agenda net-zero. Namun tidak satupun kota ini memiliki regulasi polusi suara yang
+      terintegrasi ke dalam rencana transisi iklim mereka.
+      <strong>Penelitian Oxford menjadi argumen akademik pertama yang menempatkan noise policy
+      sebagai komponen wajib dalam kerangka adaptasi dan mitigasi iklim global</strong> —
+      dan implikasinya paling mendesak di kawasan yang urbanisasinya paling cepat.
+    </p>
+  </div>
+
+  <!-- ═══════════════════ SECTION 5 ═══════════════════ -->
+  <h2>Trump, COP30, dan Kontradiksi Kebijakan yang Semakin Melebar</h2>
+
+  <p>
+    Pada Januari 2025, Presiden Donald Trump menandatangani perintah eksekutif yang menarik
+    Amerika Serikat dari Paris Agreement untuk kedua kalinya. Keputusan ini tidak mengejutkan
+    secara politik — tetapi konsekuensinya terhadap arsitektur hukum iklim internasional
+    lebih dalam dari sekadar kehilangan satu penandatangan besar. AS adalah sumber emisi
+    historis terbesar. Ketidakhadirannya memperlemah argumen hukum tentang tanggung jawab
+    bersama yang berbeda-beda (<em>common but differentiated responsibilities</em>) yang menjadi
+    fondasi negosiasi iklim global.
+  </p>
+  <p>
+    Di saat yang sama, Climate Action Tracker mencatat bahwa pada COP30 November 2025, proyeksi
+    pemanasan akibat kebijakan yang sedang diimplementasikan masih mengarah ke
+    <strong>2,5–2,7°C</strong> di akhir abad — jauh dari 1,5°C. NDC terbaru rata-rata hanya
+    berkomitmen pada pengurangan emisi 20–30% dari baseline, sementara sains menuntut penurunan
+    45% pada 2030 relatif terhadap 2010 untuk sekadar menjaga peluang 50% membatasi pemanasan
+    di bawah 1,5°C.
+  </p>
+
+  <div class="callout red">
+    <div class="callout-label">⚖️ Kontradiksi Kebijakan Terbesar 2025</div>
+    <p>
+      Hukum internasional mengatakan 1,5°C masih wajib dikejar. Fisika mengatakan kita sudah
+      berada di atas angka itu hampir dua tahun. Ekonomi mengatakan tiap fraksi derajat di atas
+      ambang batas akan sangat mahal. Dan kebijakan yang sedang diimplementasikan mengarah ke
+      2,5°C. <strong>Kesenjangan antara komitmen dan kenyataan ini adalah krisis tata kelola
+      yang belum memiliki mekanisme penegakan yang efektif.</strong>
+    </p>
+  </div>
+
+  <!-- ═══════════════════ SECTION 6 ═══════════════════ -->
+  <h2>Implikasi untuk Indonesia dan Asia Tenggara: Di Mana Risiko Terbesar Berada</h2>
+
+  <p>
+    Asia Tenggara menanggung risiko iklim yang tidak proporsional dibanding kontribusinya terhadap
+    emisi global. Indonesia, Filipina, Vietnam, dan Bangladesh termasuk dalam kelompok negara yang
+    paling rentan terhadap dampak fisik perubahan iklim — dari kenaikan permukaan laut, intensifikasi
+    siklon tropis, hingga degradasi produktivitas pertanian akibat heat stress.
+  </p>
+  <p>
+    Namun yang lebih mengkhawatirkan dari perspektif kebijakan adalah kesenjangan antara
+    ambisi NDC dan jalur aktual emisi. Indonesia berkomitmen mengurangi emisi 32% dengan upaya
+    sendiri dan 43% dengan dukungan internasional pada 2030. Sementara itu, ekspansi batubara
+    masih berlanjut, dan Just Energy Transition Partnership (JETP) yang disepakati pada G20 Bali
+    2022 masih tersandung tantangan implementasi yang belum sepenuhnya terselesaikan.
+  </p>
+
+  <div class="data-table-wrap">
+    <table>
+      <thead>
+        <tr>
+          <th>Dimensi Risiko</th>
+          <th>Kondisi Saat Ini</th>
+          <th>Implikasi dari Riset Oxford</th>
+          <th>Prioritas Kebijakan</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><strong>Ekonomi</strong></td>
+          <td>Ketergantungan ekspor berbasis komoditas fosil tinggi (batubara)</td>
+          <td>Bahkan overshoot "sementara" di atas 1,5°C menurunkan GDP — dengan risiko stranded assets fosil yang signifikan</td>
+          <td>Akselerasi diversifikasi ekonomi & dekarbonisasi industri berat</td>
+        </tr>
+        <tr>
+          <td><strong>Hukum</strong></td>
+          <td>NDC Indonesia berkomitmen 32–43% reduksi emisi 2030, tetapi masih di bawah ambisi 1,5°C</td>
+          <td>Hukum internasional semakin menuntut net-negative, bukan sekadar net-zero — NDC yang ada tidak cukup</td>
+          <td>Revisi NDC dengan target berbasis sains; integrasikan CDR dalam rencana jangka panjang</td>
+        </tr>
+        <tr>
+          <td><strong>Kesehatan Publik</strong></td>
+          <td>Polusi udara dari batu bara masih jadi masalah utama; noise policy belum ada dalam kerangka iklim</td>
+          <td>Polusi suara adalah komponen planetary health yang under-addressed; transisi ke EV tanpa perencanaan suara bisa ciptakan risiko baru</td>
+          <td>Integrasikan noise health policy ke dalam rencana JETP dan transisi transportasi</td>
+        </tr>
+        <tr>
+          <td><strong>Infrastruktur</strong></td>
+          <td>Ekspansi MRT Jakarta, LRT Jabodebek, BRT — semua berbasis elektrifikasi</td>
+          <td>Studi Oxford: transisi transportasi harus disertai perencanaan dampak suara eksplisit</td>
+          <td>Masukkan noise impact assessment dalam AMDAL proyek infrastruktur transportasi hijau</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+
+  <!-- ═══════════════════ CLOSING ═══════════════════ -->
+  <h2>Yang Oxford Tidak Katakan Secara Eksplisit — Tapi Datanya Menyiratkan</h2>
+
+  <p>
+    Kumpulan studi dari <em>Oxford Open Climate Change</em> ini tidak menawarkan optimisme yang
+    mudah. Mereka juga tidak menawarkan fatalism. Yang mereka tawarkan adalah sesuatu yang lebih
+    langka dalam wacana perubahan iklim: kejujuran akademik yang diiringi presisi kebijakan.
+  </p>
+  <p>
+    Bumi sudah melampaui 1,5°C. Emisi fosil masih di rekor tertinggi. Jalur hukum internasional
+    ada, tetapi mekanisme penegakannya lemah. GDP global terancam kehilangan puluhan persen nilainya
+    pada skenario pemanasan tinggi. Dan polusi suara — agenda yang bahkan tidak muncul dalam sebagian
+    besar negosiasi iklim — sudah diidentifikasi sebagai komponen kesehatan planet yang tidak bisa
+    diabaikan lebih lama.
+  </p>
+  <p>
+    Bagi korporasi dan pembuat kebijakan di Asia Tenggara, pesannya sederhana namun berat:
+    ambisi iklim yang sedang dikembangkan sekarang harus didasarkan pada sains seperti yang
+    dipublikasikan oleh Oxford — bukan pada konsensus politika negosiasi yang secara historis
+    selalu tertinggal dari realitas fisik. Yang kita sebut "ambisi 2030" adalah batas minimum,
+    bukan prestasi.
+  </p>
+
+  <!-- AI INSIGHT SUMMARY -->
+  <div class="ai-summary">
+    <div class="ai-summary-label">🤖 AI Insight Summary</div>
+    <p>
+      Riset Oxford Open Climate Change (2025) menegaskan bahwa suhu bumi sudah melampaui 1,5°C
+      Paris Agreement, dengan emisi fosil di rekor 40,8 Gt CO₂; overshoot sementara di atas
+      1,5°C berpotensi menurunkan GDP hingga −55% di skenario 3°C; hukum internasional menuntut
+      net-negative — bukan sekadar net-zero; dan polusi suara adalah komponen planetary health yang
+      belum terintegrasi dalam strategi iklim manapun di dunia.
+    </p>
+  </div>
+
+  <!-- META BOX -->
+  <div class="meta-box">
+    <p><strong>Meta Description:</strong>
+    Oxford Open Climate Change 2025: suhu 1,52°C sudah terlampaui. Peringatan ilmuwan fosil, implikasi hukum overshoot, GDP −55%, & polusi suara. Analisis SDGInsight.</p>
+    <p style="margin-top:10px;"><strong>SEO Slug:</strong>
+    <code>/iklim/overshoot-15c-oxford-implikasi-hukum-ekonomi-kesehatan</code></p>
+    <p style="margin-top:10px;"><strong>Kategori:</strong> Iklim Deep Insight &nbsp;|&nbsp;
+    <strong>Tags:</strong> Temperature Overshoot · 1.5°C Paris · Fossil Fuel · Net-Negative · Climate Law · GDP Climate Risk · Planetary Health · Noise Pollution · SDG 13 · NDC · Oxford OUP</p>
+    <p style="margin-top:10px;"><strong>Editorial Note:</strong> Artikel ini disusun berdasarkan analisis mendalam terhadap publikasi jurnal peer-reviewed Oxford Open Climate Change, Oxford University Press (2025), serta data dari laporan Indicators of Global Climate Change 2024 dan State of Climate Report 2025. SDGInsight berkomitmen pada jurnalisme berbasis bukti untuk isu SDGs dan keberlanjutan global.</p>
+  </div>
+
+</main>
+
+<footer>
+  <p>© 2026 <strong style="color:#7eb8f7;">SDGInsight.com</strong> — Jurnalisme Keberlanjutan Berbasis Bukti</p>
+  <p style="margin-top:6px;">
+    <a href="#">Kebijakan Privasi</a> &nbsp;·&nbsp;
+    <a href="#">Hubungi Redaksi</a> &nbsp;·&nbsp;
+    <a href="#">Panduan Sitasi</a> &nbsp;·&nbsp;
+    <a href="#">Daftar Newsletter</a>
+  </p>
+</footer>
+
+</body>
+</html>
